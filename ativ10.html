@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1 id="num">0</h1>
+
+    <button id="-1">-1</button>
+    <button id="+1">+1</button>
+
+    <script>
+      const numero = document.getElementById('num');
+      const menos = document.getElementById('-1');
+      const mais = document.getElementById('+1');
+      let contador = 0;
+
+      menos.addEventListener('click', function () {
+        numero.textContent = contador--;
+        numero.textContent = contador;
+
+        if (contador < 0) {
+          numero.style.color = 'red';
+        } else if (contador >= 1) {
+          numero.style.color = 'blue';
+        } else {
+          numero.style.color = 'black';
+        }
+      });
+
+      mais.addEventListener('click', function () {
+        numero.textContent = contador++;
+        numero.textContent = contador;
+        if (contador < 0) {
+          numero.style.color = 'red';
+        } else if (contador >= 1) {
+          numero.style.color = 'blue';
+        } else {
+          numero.style.color = 'black';
+        }
+      });
+    </script>
+  </body>
+</html>

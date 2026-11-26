@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <button id="ligar">Ligar</button>
+    <button id="desligar">Desligar</button>
+    <p id="status"></p>
+    <script>
+      const desligaa = document.getElementById('desligar');
+      const ligaa = document.getElementById('ligar');
+      const statuss = document.getElementById('status');
+
+      desligaa.addEventListener('click', function () {
+        statuss.textContent = 'sistema desligado';
+      });
+
+      ligaa.addEventListener('click', function () {
+        statuss.textContent = 'sistema ligado';
+      });
+    </script>
+  </body>
+</html>

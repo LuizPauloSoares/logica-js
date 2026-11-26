@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>lista de tarefas</h1>
+    <label for="descricao">descrição</label>
+    <input type="text" name="descricao" id="descricao" />
+    <button id="btn_adicionar">adicionar</button>
+
+    <ul id="lista"></ul>
+
+    <script>
+      const descricao = document.getElementById('descricao');
+      const lista = document.getElementById('lista');
+
+      lista.addEventListener('click', (e) => {
+        if (e.target.tagName === 'LI') {
+          e.target.remove();
+        }
+      });
+
+      document.getElementById('btn_adicionar').addEventListener('click', () => {
+        lista.innerHTML += `<li>${descricao.value}</li>`;
+      });
+    </script>
+  </body>
+</html>

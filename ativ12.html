@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <style>
+      body {
+        transition: 0.5s;
+        font-family: sans-serif;
+      }
+      .red {
+        background-color: red;
+        color: aliceblue;
+      }
+
+      .green {
+        background-color: greenyellow;
+        color: aliceblue;
+      }
+
+      .blue {
+        background-color: blue;
+        color: aliceblue;
+      }
+    </style>
+  </head>
+
+  <body id="pagina">
+    <h1>clique para alterar</h1>
+    <button id="btn1">vermelho</button>
+    <button id="btn2">azul</button>
+    <button id="btn3">verde</button>
+
+    <script>
+      const btn = document.getElementById('btn1');
+      const btn2 = document.getElementById('btn2');
+      const btn3 = document.getElementById('btn3');
+      const corpo = document.getElementById('pagina');
+
+      btn.addEventListener('click', () => {
+        corpo.classList.remove('blue', 'green');
+        corpo.classList.toggle('red');
+      });
+
+      btn2.addEventListener('click', () => {
+        corpo.classList.remove('green', 'red');
+        corpo.classList.toggle('blue');
+      });
+
+      btn3.addEventListener('click', () => {
+        corpo.classList.remove('blue', 'red');
+        corpo.classList.toggle('green');
+      });
+    </script>
+  </body>
+</html>

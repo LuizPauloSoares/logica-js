@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      function validacaooo() {
+        const senha = 'UM2trez@Çenha';
+        const nome = 'vorcaro orelha do rodo oruan inacio';
+
+        let senhaUSu = '';
+        let nomeUSu = '';
+        let tentativa = 0;
+
+        while (tentativa < 3 && (senhaUSu !== senha || nomeUSu !== nome)) {
+          tentativa++;
+          senhaUSu = prompt('senha : ');
+          nomeUSu = prompt('nome : ');
+          console.log(tentativa);
+
+          if (nome === nomeUSu && senha === senhaUSu) {
+            console.log('acesso permitido');
+          } else if (tentativa == 3) {
+            console.log('3 tentativas erradas, bloqueadoooooooooooooo');
+          }
+          else{
+            console.log('senha ou usuario incorreto tente novamente');
+          } 
+          
+        }
+      }
+
+      validacaooo();
+    </script>
+  </body>
+</html>

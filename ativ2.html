@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      function semzero() {
+        let num;
+
+        let valores = [];
+        let total;
+        while (num != 0) {
+          num = prompt('me fala um numero');
+
+          valores.push(num);
+          total = valores.length;
+        }
+        console.log(valores);
+        console.log(`total de valores e ${total}`);
+      }
+
+      semzero();
+    </script>
+  </body>
+</html>

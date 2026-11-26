@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <button id="btn">clique aq</button>
+    <p id="msg"></p>
+
+    <script>
+      const botao = document.getElementById('btn');
+      const mensagem = document.getElementById('msg');
+
+      const valores = [
+        'Olá!',
+        'Bem-vindo!',
+        'Você está aprendendo JavaScript!',
+      ];
+      let msg = 0;
+
+      botao.addEventListener('click', function () {
+        mensagem.textContent = valores[msg];
+        msg += 1;
+        if (msg === valores.length) {
+          msg = 0;
+        }
+      });
+    </script>
+  </body>
+</html>

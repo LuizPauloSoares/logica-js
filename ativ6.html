@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      function media(nota1, nota2) {
+        media = (nota1 + nota2) / 2;
+        if (media > 7) {
+          return 'aprovado';
+        } else if (media >= 5) {
+          return 'Recuperação';
+        } else {
+          return 'Reprovado';
+        }
+      }
+
+      const n1 = Number(prompt('me fale a primeira nota'));
+      const n2 = Number(prompt('me fale a segunda nota'));
+      console.log(`status aluno : ${media(n1, n2)}`);
+    </script>
+  </body>
+</html>
